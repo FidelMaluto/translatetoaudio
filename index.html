@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texto pra áudio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+    <h1>Speaker</h1>
+    <div class="div">
+        <textarea id="t" placeholder="Digite..."></textarea><br>
+        <button onclick="speechSynthesis.speak
+    (new SpeechSynthesisUtterance(t.value))">Speak</button>
+    </div>
+</body>
+
+</html> 
