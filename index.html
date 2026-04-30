@@ -1,20 +1,39 @@
 <!DOCTYPE html>
 <html lang="pt">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Texto pra áudio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speaker Pro+</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
 </head>
+<body>
 
-<body> 
-    <h1>Speaker</h1>
-    <div class="div">
-        <textarea id="t" placeholder="Digite..."></textarea><br>
-        <button onclick="speechSynthesis.speak
-    (new SpeechSynthesisUtterance(t.value))">Speak</button>
+<div class="container">
+    <h1>🔊 Speaker Pro+</h1>
+
+    <textarea id="text" placeholder="Digite o texto aqui..."></textarea>
+
+    <div class="controls">
+        <label>Escolher voz:</label>
+        <select id="voiceSelect"></select>
+
+        <label>Velocidade:</label>
+        <input type="range" id="rate" min="0.5" max="2" step="0.1" value="1">
+
+        <label>Tom:</label>
+        <input type="range" id="pitch" min="0" max="2" step="0.1" value="1">
     </div>
-</body>
 
-</html> 
+    <div class="buttons">
+        <button class="play" onclick="falar()">▶</button>
+        <button class="pause" onclick="pausar()">⏸</button>
+        <button class="stop" onclick="parar()">⏹</button>
+    </div>
+
+    <footer>Fidel Maluto</footer>
+</div>
+
+</body>
+</html>
